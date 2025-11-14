@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday!</title>
+<style>
+  body {
+    margin: 0;
+    overflow: hidden;
+    font-family: "Poppins", sans-serif;
+    overflow: hidden;
+  }
+
+  html{
+    overflow: hidden;
+    overflow-y: hidden;
+    overflow-x: hidden;
+  }
+
+  /* Видео фон */
+  .img {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+  }
+
+  /* Лука */
+  .luka {
+    position: absolute;
+    bottom: 0;
+    right: 10%;
+    width: 200px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+  }
+
+  .lenta{
+    position: absolute;
+    bottom: 270px;
+    right: 4%;
+    width: 400px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+  }
+
+  .shapka{
+    position: absolute;
+    bottom: 270px;
+    right: 20%;
+    width: 110px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+  }
+
+  .luka:hover {
+    transform: scale(1.05);
+  }
+
+  /* Облако */
+  .speech {
+    position: absolute;
+    bottom: 40%;
+    right: 25%;
+    background: rgba(255, 255, 255, 0.8);
+    color: #1e3a8a;
+    padding: 20px 25px;
+    border-radius: 20px;
+    width: 250px;
+    font-size: 16px;
+    box-shadow: 0 0 20px rgba(30, 58, 138, 0.4);
+    opacity: 0;
+    transition: opacity 0.5s ease;
+  }
+
+  /* Кнопка-переключатель (работает без JS) */
+  #toggle:checked ~ .speech {
+    opacity: 1;
+  }
+
+  /* Прячем чекбокс */
+  #toggle {
+    display: none;
+  }
+
+  @media only screen and(max-width:768px;){
+    
+  }
+</style>
+</head>
+<body>
+
+<!-- Фон-видео -->
+<img src="./3b1a891cab7fece35d28825e41718ae5.jpg" alt="">
+
+<img class="lenta" src="./a94f72021a1584abbbed515525597da3-Photoroom.png" alt="">
+
+<!-- Переключатель -->
+<input type="checkbox" id="toggle">
+
+<!-- Лука как кнопка -->
+<label for="toggle">
+  <img src="./WhatsApp Image 2025-11-14 at 17.09.21-Photoroom.png" class="luka" alt="Luka from Alien Stage">
+</label>
+
+<img class="shapka" src="./Chapeau D'anniversaire PNG - Chapeau D'anniversaire Célébration Faire La Fête illustration transparente-Photoroom.png" alt="">
+
+<!-- Облако с поздравлением -->
+<div class="speech">
+  <strong>С днём рождения, Аймекен!</strong><br>
+  Пусть каждый лист осени приносит тебе тепло, улыбки и музыку счастья 💙<br><br>
+  — от Луки
+</div>
+
+</body>
+</html>
